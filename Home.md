@@ -174,6 +174,37 @@ https://www.mit.edu/~levitov/book/
 https://composarc.github.io/nuct-cc-many-body-methods/doc/src/forces/chapt7.pdf
 
 
+https://barionleg.github.io/Course2ManyBodyMethods/doc/pub/intro/html/intro.html
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/pub/proj/pdf/module_test.f90
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/
+
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/
+
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/web/course.html
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/pub/intro/html/intro.html
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/pub/intro/html/intro-bs.html
+
 
 
 
