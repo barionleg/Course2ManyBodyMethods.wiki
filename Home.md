@@ -180,21 +180,38 @@ https://barionleg.github.io/Course2ManyBodyMethods/doc/pub/intro/html/intro.html
 https://barionleg.github.io/Course2ManyBodyMethods/doc/pub/proj/pdf/module_test.f90
 
 
+https://barionleg.github.io/Course2ManyBodyMethods/doc/CERN-THESIS-2016-129.pdf
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/L4_IFIC_Asamblea_2023.pdf
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/Matsubara_chap7.pdf
+
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/STUDIES_OF_COLOUR_FLOW_IN_TOP_QUARK_PAIR.pdf
+
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/baryongenesis_3b_three_bodys_effect%20(1).gif
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/Задача трёх тел — Википедия.pdf
+
+
+
+
+https://barionleg.github.io/Course2ManyBodyMethods/doc/Открытие управляющих уравнений из данных путем разреженной идентификации нелинейных динамических систем _ PNAS.pdf
+
+
+
 https://barionleg.github.io/Course2ManyBodyMethods/doc/
 
 
-https://barionleg.github.io/Course2ManyBodyMethods/doc/
-
 
 https://barionleg.github.io/Course2ManyBodyMethods/doc/
 
-
-
-https://barionleg.github.io/Course2ManyBodyMethods/doc/
-
-
-
-https://barionleg.github.io/Course2ManyBodyMethods/doc/
 
 
 https://barionleg.github.io/Course2ManyBodyMethods/doc/web/course.html
