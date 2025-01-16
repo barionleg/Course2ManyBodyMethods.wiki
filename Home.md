@@ -5,6 +5,8 @@ https://barionleg.github.io/Course2ManyBodyMethods/doc/web/index.html
 
 https://barionleg.github.io/Course2ManyBodyMethods/doc/web/course.html
 
+release barionleg: https://github.com/barionleg/Course2ManyBodyMethods/releases/tag/3.b
+
 
 [better gif image release 3.b](https://github.com/composarc/nuct-cc-many-body-methods/releases/download/3.b/baryongenesis_3_body_methods_3b.gif)
 
