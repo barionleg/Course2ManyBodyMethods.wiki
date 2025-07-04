@@ -14,6 +14,13 @@ release barionleg: https://github.com/barionleg/Course2ManyBodyMethods/releases/
 
 ![5_4_800_36_downscaled-ezgif com-optimize](https://github.com/user-attachments/assets/d4ace97a-9a20-40a4-9511-2e2da88fab7e)
 
+https://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/intro/html/intro.html
+
+![image](https://github.com/user-attachments/assets/05deefc5-29a1-425c-9611-9dc4eae70b02)
+
+![image](https://github.com/user-attachments/assets/00a022ff-86a0-4f29-921d-d09096dd8a15)
+
+![image](https://github.com/user-attachments/assets/d77509f8-5ebd-4dee-a954-f17ddf6dd09b)
 
 
 https://en.wikipedia.org/wiki/Three-body_problem
