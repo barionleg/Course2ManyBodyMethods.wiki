@@ -15,6 +15,21 @@ even when I split a bit of 📼 film, häppends strange things, I able to start 
 
 <img width="1366" height="768" alt="Skärmbild 2025-12-14 124419" src="https://github.com/user-attachments/assets/69a8366a-0ee3-4437-9641-054ea111c2f6" /> ___ ___
 
+little lirical turn with R KELLY: Tonight I saw a dream with my childhood best friends untile I leider move at my GrandParants garden grounded huge multientrance House place & my neighbours brother & sister we was together again and I hold her and it was so realistic, I fill love as in childhood.
+
+If I could a show all my loving people, who are in different movies and serials suddennly ... some singing, but I guess they have no idea about, and somehow I fell those brain was wasched by kidhijackers, who probably killed those sciensist parants and hold uss ower there like in "KONSTLAGER" (like Conclager or Concentrations  lager or camp, but ART or probably ARTZ LAGER because my GrandParant was doctors = ARTZ and it happends on our land, because they save Pregnant Wemens from Sank-Petersbourg at blokade time at 1942, because they was Gynecologist & Pediatres and they last whole Hospital to the Plane and fly away untill there began canibalism and probably all that Pregnant Wemen children should die; But at Soviet Time was not so easy and they needed some other names and I guess he, my GrandPAPPA he collect all died relatives papers in Soviet Georgia & by that pappers generate new documents for them; and probably because I had in a class dubles of my cousinas or uncles etc ... but they probably even not guess about and play those torthurers games ...
+
+I think people self have to find out solution for interstellar movements; kontakt me please if you belive like I, that in our ☶ gens are huge materials and only way to read it are our cooperation and meetings in reality.
+
+Thanks!
+
+barionleg Aibolem mm
+
+PARIS Clichy 20251214_14:16
+
+
+https://www.youtube.com/watch?v=MRuEjGK7Eu8
+
 https://barionleg.github.io/Course2ManyBodyMethods/doc/web/index.html
 
 https://barionleg.github.io/Course2ManyBodyMethods/doc/web/course.html
