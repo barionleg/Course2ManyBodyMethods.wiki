@@ -1,6 +1,16 @@
 [Welcome to the Course2ManyBodyMethods wiki!](https://github.com/barionleg/Course2ManyBodyMethods/wiki/Home)
 
+see readme too
+
 # Course2ManyBodyMethods 
+
+```
+♃_43_☀_Sun_🌏_
+38  8
+ \ /
+  🌏
+
+```
 
 This website contains the material pertinent to the nuclear TALENT course, see www.nucleartalent.org for more information, on Many-Body methods for nuclear physics. The present material is for the course to be held at GANIL, Caen, France from July 5 to July 25 in 2015.
 
