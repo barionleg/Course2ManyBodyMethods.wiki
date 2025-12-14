@@ -1,5 +1,7 @@
 [Welcome to the Course2ManyBodyMethods wiki!](https://github.com/barionleg/Course2ManyBodyMethods/wiki/Home)
 
+lokalt: L:\Umstwenni_R₽\3body_1968
+
 see readme too
 
 # Course2ManyBodyMethods 
