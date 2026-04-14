@@ -4,6 +4,8 @@ lokalt: L:\Umstwenni_R₽\3body_1968
 
 see readme too
 
+# [exern second quant](http://nuclearstructure.github.io/PHY981/doc/pub/secondquant/pdf/secondquant-print6.pdf)
+
 # Course2ManyBodyMethods 
 
 ```
