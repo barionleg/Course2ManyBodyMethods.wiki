@@ -2,6 +2,8 @@
 
 lokalt: L:\Umstwenni_R₽\3body_1968
 
+lokalt_2: G:\Clones_github\3_body_method
+
 see readme too
 
 # [exern second quant](http://nuclearstructure.github.io/PHY981/doc/pub/secondquant/pdf/secondquant-print6.pdf)
